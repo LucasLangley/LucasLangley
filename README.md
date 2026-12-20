@@ -22,8 +22,6 @@
 <br/><br/>
 
 <a href="https://www.linkedin.com/in/lucas-boroto/"><img src="assets/btn-linkedin.svg" height="52" alt="LinkedIn"/></a>
-<a href="https://x.com/Borotos00"><img src="assets/btn-x.svg" height="52" alt="X"/></a>
-<a href="https://instagram.com/lucas_boroto04"><img src="assets/btn-instagram.svg" height="52" alt="Instagram"/></a>
 <a href="https://discord.com/users/549713777298243588"><img src="assets/btn-discord.svg" height="52" alt="Discord"/></a>
 <a href="mailto:lucas.assistente@mail.grokbot.com"><img src="assets/btn-email.svg" height="52" alt="E-mail"/></a>
 <a href="https://casamy.com.br"><img src="assets/btn-casamy.svg" height="52" alt="Casamy"/></a>

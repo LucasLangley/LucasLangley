@@ -271,8 +271,6 @@ const files = {
   'quest-conty.svg': quest({ icon: 'chest', name: 'Desafios Conty', state: 'done', when: '7 desafios · out 2026', loot: ['Webhooks, retry, timeout e 429', 'Atribuição por cupom e UTM', 'Classificador de views falsas'] }),
   'btn-jogar.svg': button('JOGAR O PORTFÓLIO', null, { cta: true }),
   'btn-linkedin.svg': button('LINKEDIN', 'linkedin'),
-  'btn-x.svg': button('X', 'x'),
-  'btn-instagram.svg': button('INSTAGRAM', 'instagram'),
   'btn-email.svg': button('E-MAIL', 'mail'),
   'btn-discord.svg': button('DISCORD', 'heart'),
   'btn-casamy.svg': button('CASAMY', 'casamy'),
